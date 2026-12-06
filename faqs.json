@@ -1,0 +1,28 @@
+{
+    "faqs": [
+        {
+            "question": "What courses do you offer?",
+            "answer": "We offer undergraduate and postgraduate courses in various disciplines."
+        },
+        {
+            "question": "How can I apply for admission?",
+            "answer": "You can apply for admission through the college admission office or official website."
+        },
+        {
+            "question": "What are the college fees?",
+            "answer": "Fee details are available from the college administration office."
+        },
+        {
+            "question": "Is hostel accommodation available?",
+            "answer": "Yes, hostel accommodation details can be obtained from the hostel office."
+        },
+        {
+            "question": "What are the library timings?",
+            "answer": "Please contact the library department for the latest timings."
+        },
+        {
+            "question": "How can I contact the college?",
+            "answer": "You can contact the college through its official website or administration office."
+        }
+    ]
+}
